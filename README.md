@@ -1,6 +1,6 @@
 # cronai-labs/homebrew-tap
 
-Homebrew tap for [CronAI Labs](https://github.com/cronai-labs) tools.
+Homebrew tap for [CronAI](https://github.com/cronai-labs) tools.
 
 ## Install
 
